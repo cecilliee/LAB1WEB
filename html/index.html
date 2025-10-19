@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Minh Nguyen — Portfolio</title>
+  </head>
+
+  <body class="neon-glass">
+    <!-- Header / Nav -->
+    <header>
+      <h1 class="logo">Portfolio</h1>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Admin</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main content -->
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-text">
+          <h2>Welcome to My Portfolio</h2>
+          <p>
+            Hi, I'm Minh Nguyen — a passionate software engineer with experience
+            in web development and a love for creating innovative solutions.
+          </p>
+          <!-- optional: add a short tagline/saying here -->
+          <a href="projects.html" class="btn">View My Projects</a>
+        </div>
+
+        <div class="hero-image">
+          <img src="assets/catblehtest.jpg" alt="Portrait of Minh Nguyen" />
+        </div>
+      </section>
+
+      <!-- Highlights Section -->
+      <section class="highlights" aria-labelledby="highlights-title">
+        <h2 id="highlights-title" class="section-title">Highlights</h2>
+
+        <div class="cards">
+          <div class="card">
+            <h3>My Skills</h3>
+            <p>HTML, CSS, JavaScript, and a bit of Go.</p>
+            <a href="about.html" class="card-link">Learn More →</a>
+          </div>
+
+          <div class="card">
+            <h3>My Projects</h3>
+            <p>Check out some of my recent work and projects.</p>
+            <a href="projects.html" class="card-link">View Projects →</a>
+          </div>
+
+          <div class="card">
+            <h3>My Blog</h3>
+            <p>Read my latest articles and insights on software development.</p>
+            <a href="blog.html" class="card-link">Read My Blog →</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" aria-label="Footer">
+      <div class="footer-top">
+        <div class="brand">
+          <h3>Minh Nguyen</h3>
+          <p>Building clean, responsive web apps.</p>
+        </div>
+
+        <address class="contact">
+          <p>
+            <a href="mailto:minh@example.com">tanminhnguyen2004@gmail.com</a>
+          </p>
+          <p><a href="tel:+84000000000">+84 913 817 818</a></p>
+        </address>
+      </div>
+
+      <div class="footer-bottom">
+        <small
+          >© <span id="year">2025</span> Minh Nguyen. All rights
+          reserved.</small
+        >
+        <a class="back-to-top" href="#top">↑ Back to top</a>
+      </div>
+    </footer>
+
+    <!-- Tiny helper to keep year fresh -->
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

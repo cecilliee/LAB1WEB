@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Projects | Minh Nguyen</title>
+  </head>
+  <body id="top">
+    <!-- Header -->
+    <header>
+      <h1 class="logo">Portfolio</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Admin</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main -->
+    <main>
+      <!-- Page Hero -->
+      <section class="page-hero">
+        <h2>My Projects</h2>
+        <p>
+          Here are some of my favorite works and experiments in web development.
+        </p>
+      </section>
+
+      <!-- Featured Project -->
+      <section class="featured">
+        <h3>Featured: StudyCircle</h3>
+        <p>
+          lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+          eiusmod
+        </p>
+        <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript, Firebase</p>
+        <a href="#" class="btn">View Demo</a>
+        <a href="#" class="btn">Source Code</a>
+      </section>
+
+      <!-- Other Projects -->
+      <section class="projects-grid">
+        <article class="project-card">
+          <h3>Collabrite</h3>
+          <p>lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p><strong>Tech:</strong> React, Node.js, Socket.io</p>
+          <a href="#">View Demo</a> | <a href="#">Source Code</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Portfolio</h3>
+          <p>lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p><strong>Tech:</strong> HTML, CSS</p>
+          <a href="#">View Demo</a> | <a href="#">Source Code</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Property Analyzer</h3>
+          <p>lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p><strong>Tech:</strong> Go, SQL</p>
+          <a href="#">View Demo</a> | <a href="#">Source Code</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Pac-Man Web Game</h3>
+          <p>
+            I made most of these up as examples so please don't judge me! lol
+          </p>
+          <p><strong>Tech:</strong> HTML Canvas, JS</p>
+          <a href="#">View Demo</a> | <a href="#">Source Code</a>
+        </article>
+      </section>
+
+      <!-- Back to Home -->
+      <a href="index.html" class="btn">← Back to Home</a>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" aria-label="Footer">
+      <div class="footer-top">
+        <div class="brand">
+          <h3>Minh Nguyen</h3>
+          <p>Building clean, responsive web apps.</p>
+        </div>
+
+        <address class="contact">
+          <p>
+            <a href="mailto:minh@example.com">tanminhnguyen2004@gmail.com</a>
+          </p>
+          <p><a href="tel:+84000000000">+84 913 817 818</a></p>
+        </address>
+      </div>
+
+      <div class="footer-bottom">
+        <small
+          >© <span id="year">2025</span> Minh Nguyen. All rights
+          reserved.</small
+        >
+        <a class="back-to-top" href="#top">↑ Back to top</a>
+      </div>
+    </footer>
+
+    <!-- Tiny helper to keep year fresh -->
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

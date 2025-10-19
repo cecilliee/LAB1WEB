@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>About | Minh Nguyen</title>
+  </head>
+  <body id="top">
+    <!-- Header -->
+    <header>
+      <h1 class="logo">Portfolio</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Admin</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main content -->
+    <main>
+      <!-- About section -->
+      <section class="about">
+        <h2>About Me</h2>
+        <p>
+          Hi, I'm Minh Nguyen — an IT student passionate about web development
+          and building creative digital experiences. I study at International
+          University (VNU-HCM) and enjoy learning new technologies like Go and
+          JavaScript.
+        </p>
+      </section>
+
+      <!-- Education section -->
+      <section class="education">
+        <h2>Education</h2>
+        <ul>
+          <li>
+            <strong>2023–Present:</strong> IT in Information Technology,
+            International University (VNU-HCM)
+          </li>
+        </ul>
+      </section>
+
+      <!-- Skills section -->
+      <section class="skills">
+        <h2>My Skills</h2>
+        <ul>
+          <li>HTML & CSS</li>
+          <li>JavaScript (Basic)</li>
+          <li>Go Language</li>
+          <li>SQL & Database</li>
+        </ul>
+      </section>
+
+      <!-- Back link -->
+      <a href="index.html" class="btn">← Back to Home</a>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" aria-label="Footer">
+      <div class="footer-top">
+        <div class="brand">
+          <h3>Minh Nguyen</h3>
+          <p>Building clean, responsive web apps.</p>
+        </div>
+
+        <address class="contact">
+          <p>
+            <a href="mailto:minh@example.com">tanminhnguyen2004@gmail.com</a>
+          </p>
+          <p><a href="tel:+84000000000">+84 913 817 818</a></p>
+        </address>
+      </div>
+
+      <div class="footer-bottom">
+        <small
+          >© <span id="year">2025</span> Minh Nguyen. All rights
+          reserved.</small
+        >
+        <a class="back-to-top" href="#top">↑ Back to top</a>
+      </div>
+    </footer>
+
+    <!-- Tiny helper to keep year fresh -->
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
